@@ -1,0 +1,10 @@
+.partners-section { padding: 24px 6%; display: grid; grid-template-columns: 1.1fr repeat(3, 1fr); align-items: center; gap: 12px; border-block: 1px solid #dcecf0; background: #edf7fa; }
+.partners-heading .eyebrow { margin: 0 0 9px; }
+.partners-heading h2 { max-width: 160px; margin: 0; font-size: 14px; line-height: 1.4; }
+.partner-placeholder { min-height: 72px; display: grid; place-items: center; border: 1px solid #d0dfe4; background: #f8fbfc; color: #85949d; font-size: 9px; font-weight: 700; letter-spacing: 1.3px; text-align: center; text-transform: uppercase; }
+
+@media (max-width: 760px) {
+  .partners-section { grid-template-columns: 1fr 1fr; padding: 22px 6%; }
+  .partners-heading { grid-column: 1 / -1; }
+  .partners-heading h2 { max-width: none; }
+}

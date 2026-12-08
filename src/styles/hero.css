@@ -1,0 +1,12 @@
+.hero-section { padding: 58px 6% 56px; background: linear-gradient(135deg, #f7fbfc, #edf7fa 58%, #f8fbfc); text-align: center; }
+.eyebrow-centered { justify-content: center; }
+.hero-section h1 { max-width: 760px; margin: 18px auto 15px; color: var(--ink); font-size: clamp(34px, 4.2vw, 52px); letter-spacing: -1.7px; line-height: 1.06; }
+.hero-section h1 span { color: #1783a9; }
+.hero-description { max-width: 680px; margin: 0 auto; color: #5d6d77; font-size: 14px; line-height: 1.75; }
+.highlight-list { margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; }
+.highlight-list li { padding: 9px 11px; border: 1px solid #c6dce4; color: #356b80; font-size: 9px; letter-spacing: .8px; text-transform: uppercase; }
+
+@media (max-width: 760px) {
+  .hero-section { padding: 42px 6% 38px; }
+  .hero-section h1 { font-size: 38px; }
+}

@@ -1,0 +1,33 @@
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: #15212b;
+  background: #e9eef0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #15212b;
+  --muted: #63727d;
+  --blue: #167da8;
+  --cyan: #56b7d4;
+  --line: #dce5e9;
+  --pale: #edf7fa;
+  --white: #fff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { min-width: 320px; margin: 0; }
+a { color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+#root { max-width: 1180px; margin: 20px auto; background: var(--white); box-shadow: 0 20px 70px #172c3b20; }
+main { display: block; }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: #287f9d; font-size: 10px; font-weight: 750; letter-spacing: 2px; text-transform: uppercase; }
+.eyebrow::before { width: 20px; height: 1px; background: var(--cyan); content: ""; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 17px; border-radius: 3px; font-size: 12px; font-weight: 700; text-decoration: none; transition: background-color .18s ease, transform .18s ease; }
+.button:hover { transform: translateY(-1px); }
+.button-primary { background: var(--blue); color: white; }
+.button-primary:hover { background: #11698f; }
+
+@media (max-width: 760px) {
+  #root { margin: 0; }
+}
